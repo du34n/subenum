@@ -1,0 +1,7 @@
+# Allowlist: scan results must never be committed.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!subenum_v7.sh
+!katana-recon.sh
